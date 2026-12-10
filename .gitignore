@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Agency data: never committed (approved/, quarantine/, raw files)
+data/
+
+# Full golden set and evaluation database dumps live in private storage
+evals/golden/private/
+*.dump
+*.dump.gz
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+
+# Web UI
+node_modules/
+.next/
+
+# Agent scratch files
+_codex-*.md
+_out*.txt
