@@ -1,0 +1,6 @@
+api_domain        = "rag-api.logosfirst.dev"
+image_tag         = "latest"
+db_instance_class = "db.t4g.micro"
+db_engine_version = "17"
+task_cpu          = 256
+task_memory       = 512

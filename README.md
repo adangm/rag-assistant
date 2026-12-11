@@ -4,6 +4,8 @@ A question-answering assistant for a small travel agency. It answers staff quest
 
 Status: **M0 · Foundations** in progress. The full plan, data rules and milestones are in [docs/SPEC.md](docs/SPEC.md).
 
+Infrastructure: see [infra/README.md](infra/README.md) for AWS setup and teardown.
+
 ## Run locally
 
 Requirements: [uv](https://docs.astral.sh/uv/), Docker.
