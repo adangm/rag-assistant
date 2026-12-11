@@ -9,6 +9,8 @@ htmlcov/
 
 # Agency data: never committed (approved/, quarantine/, raw files)
 data/
+approved/
+quarantine/
 
 # Full golden set and evaluation database dumps live in private storage
 evals/golden/private/
